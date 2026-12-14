@@ -1,3 +1,4 @@
+import { SITE } from "@/config/site";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, MessageSquareQuote, Phone } from "lucide-react";
@@ -45,6 +46,7 @@ export default async function TestimonialsPage() {
                   We only publish genuine feedback from real customers, and we&apos;re gathering it now. In the meantime, we&apos;re
                   happy to talk through your project and answer any questions directly.
                 </p>
+                <a href={SITE.googleProfileUrl} target="_blank" rel="noopener noreferrer" className="btn btn-outline-dark mt-6">Read Our Google Reviews</a>
                 <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
                   <Link href="/contact#quote-form" className="btn btn-primary">
                     Request a Quote <ArrowRight className="arrow h-4 w-4" aria-hidden="true" />

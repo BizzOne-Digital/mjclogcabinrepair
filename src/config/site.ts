@@ -10,9 +10,10 @@ export const SITE = {
   domain: "mjclogcabinrepair.com",
   email: "mjclogcabinrepair@aol.com",
   phone: "(207) 631-7411",
-  serviceArea: "Maine, United States",
+  serviceArea: "Hudson, Maine, United States",
   serviceAreaShort: "Serving Maine",
   experienceSince: 1988,
+  googleProfileUrl: "https://share.google/vJSaJtxzBCMvWVgBm",
 } as const;
 
 export const NAV_LINKS = [
@@ -62,8 +63,8 @@ export const DEFAULT_SERVICES: ServiceData[] = [
       "Timber and log home craftsmanship",
       "Personalized project requirements",
     ],
-    image: "/images/services/construction.webp",
-    imageAlt: "Crew raising the log walls and timber frame of a new log home",
+    image: "/images/services/real-construction.webp",
+    imageAlt: "New log home under construction by MJC, with fresh log walls and roof framing",
     icon: "home",
     order: 1,
     published: true,
@@ -80,8 +81,8 @@ export const DEFAULT_SERVICES: ServiceData[] = [
       "Log restoration",
       "Preservation of existing log homes",
     ],
-    image: "/images/services/log-rot-repair.webp",
-    imageAlt: "Craftsman repairing a rotted log on a log home wall",
+    image: "/images/services/real-log-rot-repair.webp",
+    imageAlt: "New replacement log sections fitted into an older log wall",
     icon: "hammer",
     order: 2,
     published: true,
@@ -98,8 +99,8 @@ export const DEFAULT_SERVICES: ServiceData[] = [
       "Weather-related maintenance",
       "General log home care",
     ],
-    image: "/images/services/maintenance.webp",
-    imageAlt: "Worker inspecting the exterior logs of a cabin",
+    image: "/images/services/real-maintenance.webp",
+    imageAlt: "Log home exterior during repair and maintenance work",
     icon: "clipboard",
     order: 3,
     published: true,
@@ -116,8 +117,8 @@ export const DEFAULT_SERVICES: ServiceData[] = [
       "Draft and moisture protection",
       "Replacement of deteriorated caulking where appropriate",
     ],
-    image: "/images/services/caulking.webp",
-    imageAlt: "Gloved worker applying caulk between log courses",
+    image: "/images/services/real-caulking.webp",
+    imageAlt: "Crew member sealing log joints on a cabin from a ladder",
     icon: "droplets",
     order: 4,
     published: true,
@@ -129,8 +130,8 @@ export const DEFAULT_SERVICES: ServiceData[] = [
     description:
       "A quality stain and finish brings out the warmth of natural wood and adds a layer of protection against sun and weather. I handle exterior staining and protective finishing to restore your home's appearance and help it hold up season after season.",
     bullets: ["Exterior wood staining", "Protective finishing", "Timber appearance restoration", "Weather protection"],
-    image: "/images/services/staining.webp",
-    imageAlt: "Brush applying protective stain to log home exterior",
+    image: "/images/services/real-staining.webp",
+    imageAlt: "Freshly stained log chalet exterior",
     icon: "brush",
     order: 5,
     published: true,
@@ -213,14 +214,16 @@ export const DEFAULT_FAQS: FaqData[] = [
 export type GalleryData = { title: string; alt: string; image: string; category: string; order: number; published: boolean; illustrative: boolean };
 
 export const DEFAULT_GALLERY: GalleryData[] = [
-  { title: "Log home at dusk", alt: "Snow-covered log home with glowing windows at sunset", image: "/images/hero/hero-desktop.webp", category: "Log Homes", order: 1, published: true, illustrative: true },
-  { title: "Lodge-style log home", alt: "Large log home with stone steps and wide porch at golden hour", image: "/images/gallery/cabin-02.webp", category: "Log Homes", order: 2, published: true, illustrative: true },
-  { title: "Timber craftsmanship", alt: "Craftsman hand-planing a log", image: "/images/gallery/timber-work.webp", category: "Construction", order: 3, published: true, illustrative: true },
-  { title: "Golden hour cabin", alt: "Log cabin with large windows and stone steps in the evening light", image: "/images/gallery/cabin-01.webp", category: "Log Homes", order: 4, published: true, illustrative: true },
-  { title: "Front porch detail", alt: "Log home entrance with stone pillars and flowers", image: "/images/gallery/cabin-03.webp", category: "Log Homes", order: 5, published: true, illustrative: true },
-  { title: "Timber restoration", alt: "Craftsman restoring weathered logs on a cabin wall", image: "/images/gallery/restoration.webp", category: "Restoration", order: 6, published: true, illustrative: true },
-  { title: "Lakeside log home", alt: "Log home on a lakeshore surrounded by pine trees", image: "/images/gallery/lake-cabin.webp", category: "Log Homes", order: 7, published: true, illustrative: true },
-  { title: "Winter property care", alt: "Log home lit up after a fresh snowfall", image: "/images/gallery/winter-cabin.webp", category: "Winter", order: 8, published: true, illustrative: true },
+  { title: "New log home build", alt: "Fresh log walls and roof framing on a new MJC log home", image: "/images/projects/new-build-framing.webp", category: "Construction", order: 1, published: true, illustrative: false },
+  { title: "Log walls going up", alt: "Log walls being stacked on a new build", image: "/images/projects/new-build-walls.webp", category: "Construction", order: 2, published: true, illustrative: false },
+  { title: "Finished new build", alt: "Completed log home built by MJC", image: "/images/projects/new-build-finished.webp", category: "Construction", order: 3, published: true, illustrative: false },
+  { title: "Custom log home details", alt: "Log home exterior with tall windows and log gable", image: "/images/projects/log-home-chimney.webp", category: "Log Homes", order: 4, published: true, illustrative: false },
+  { title: "Log lodge restoration", alt: "Large multi-storey log lodge with corner log repairs", image: "/images/projects/lodge-restoration.webp", category: "Restoration", order: 5, published: true, illustrative: false },
+  { title: "Corner notch repair", alt: "Close-up of a repaired log corner notch", image: "/images/projects/corner-notch-repair.webp", category: "Restoration", order: 6, published: true, illustrative: false },
+  { title: "Sill log replacement", alt: "New lower logs replacing rotted sill logs", image: "/images/projects/sill-log-replacement.webp", category: "Restoration", order: 7, published: true, illustrative: false },
+  { title: "Sealing a cabin", alt: "Crew member sealing log joints on a cabin", image: "/images/projects/cabin-sealing.webp", category: "Maintenance", order: 8, published: true, illustrative: false },
+  { title: "Chalet staining", alt: "Freshly stained A-frame log chalet", image: "/images/projects/a-frame-stain.webp", category: "Maintenance", order: 9, published: true, illustrative: false },
+  { title: "Interior renovation", alt: "Log home interior renovation", image: "/images/projects/interior-renovation.webp", category: "Interiors", order: 10, published: true, illustrative: false },
 ];
 
 /** Editable page content. Keys are rendered by the public pages. */
@@ -260,7 +263,7 @@ export const PAGE_DEFAULTS = {
     introTitle: "Hi, I'm Maxime Chausse",
     introText:
       "I started building log homes in 1988 and spent the next 28 years with the same log home company in Massachusetts. In 2016, I moved to Maine and started my own business.\n\nI'm a small company, and I like it that way. When you call, you talk to me. When the work gets done, I'm the one doing it. I treat every job like it's my own home, and I'll take your ideas and designs and make them a reality.",
-    introImage: "/images/about/log-home.webp",
+    introImage: "/images/about/real-log-home.webp",
     philosophyTitle: "Every Home Treated Like My Own",
     philosophyText:
       "Good log home work comes down to patience, care, and doing things right the first time. Whether it's a new build, a rotted log, or a fresh coat of stain, I give every project the same attention I'd want for my own home.",
@@ -316,7 +319,7 @@ export const DEFAULT_SETTINGS: SiteSettingsData = {
   phone: SITE.phone,
   email: SITE.email,
   serviceArea: SITE.serviceArea,
-  logoUrl: "",
+  logoUrl: "/images/branding/mjc-logo.webp",
   footerText:
     "An owner-operated log home business serving Maine. Construction, restoration, maintenance, and seasonal snow plowing, backed by experience since 1988.",
   facebookUrl: "",

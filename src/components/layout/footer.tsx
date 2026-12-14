@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, Mail, MapPin, Phone } from "lucide-react";
-import { NAV_LINKS, type ServiceData, type SiteSettingsData } from "@/config/site";
+import { NAV_LINKS, SITE, type ServiceData, type SiteSettingsData } from "@/config/site";
 import { telHref } from "@/lib/utils";
 import { Logo } from "./logo";
 import { BackToTop } from "./back-to-top";
@@ -101,6 +101,7 @@ export function Footer({ settings, services }: { settings: SiteSettingsData; ser
             &copy; <CopyrightYear /> {settings.businessName}. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
+            <a href={SITE.googleProfileUrl} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-hemi">Google Reviews</a>
             <PrivacyDialog email={settings.email} />
             <BackToTop />
           </div>

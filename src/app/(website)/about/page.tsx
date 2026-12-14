@@ -46,7 +46,7 @@ export default async function AboutPage() {
         <div className="container-site grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
           <Reveal className="relative">
             <div className="relative aspect-[4/3.2] overflow-hidden rounded-[10px] shadow-warm-lg">
-              <Image src={safeImage(c.introImage, "/images/about/log-home.webp")} alt="Log home with a covered porch in the mountains (illustrative image)" fill sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
+              <Image src={safeImage(c.introImage, "/images/about/log-home.webp")} alt="Log home built by MJC" fill sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
             </div>
             <div className="absolute -right-3 -bottom-8 rounded-[10px] bg-charcoal px-7 py-6 text-white shadow-warm-lg sm:-right-8">
               <p className="font-serif text-4xl font-bold text-hemi">1988</p>
@@ -113,7 +113,7 @@ export default async function AboutPage() {
               ))}
             </ul>
             <div className="relative mt-4 aspect-[16/9] overflow-hidden rounded-[10px]">
-              <Image src="/images/gallery/winter-cabin.webp" alt="Log home after a snowfall (illustrative image)" fill sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover" />
+              <Image src="/images/projects/lodge-restoration.webp" alt="Log lodge restoration project by MJC" fill sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover" />
             </div>
           </Reveal>
         </div>

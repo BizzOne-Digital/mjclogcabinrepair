@@ -8,7 +8,7 @@ export function Logo({ logoUrl, name, className }: { logoUrl?: string; name: str
   return (
     <Link href="/" className={cn("group inline-flex items-center gap-3", className)} aria-label={`${name} home`}>
       {hasLogo ? (
-        <Image src={logoUrl} alt={name} width={180} height={72} className="h-12 w-auto object-contain sm:h-14" priority />
+        <Image src={logoUrl} alt={name} width={180} height={72} className="h-12 w-auto rounded-md bg-white object-contain p-1 sm:h-14" priority />
       ) : (
         <span className="flex items-center gap-3">
           <svg viewBox="0 0 48 40" className="h-10 w-12 shrink-0 sm:h-11" aria-hidden="true">

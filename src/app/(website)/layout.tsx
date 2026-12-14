@@ -20,7 +20,8 @@ export default async function WebsiteLayout({ children }: { children: React.Reac
     image: siteUrl("/images/hero/hero-desktop.webp"),
     founder: { "@type": "Person", name: SITE.owner },
     areaServed: { "@type": "State", name: "Maine", containedInPlace: { "@type": "Country", name: "United States" } },
-    address: { "@type": "PostalAddress", addressRegion: "ME", addressCountry: "US" },
+    address: { "@type": "PostalAddress", addressLocality: "Hudson", addressRegion: "ME", addressCountry: "US" },
+    sameAs: [SITE.googleProfileUrl],
     description: settings.footerText,
     hasOfferCatalog: {
       "@type": "OfferCatalog",
