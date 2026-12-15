@@ -98,8 +98,8 @@ export function Header({ phone, email, area, logoUrl, name }: Props) {
         </div>
       </div>
 
-      <div className="container-site flex h-[74px] items-center justify-between gap-6 lg:h-[84px]">
-        <Logo logoUrl={logoUrl} name={name} />
+      <div className="container-site flex h-[88px] items-center justify-between gap-6 lg:h-[104px]">
+        <Logo logoUrl={logoUrl} name={name} imageClassName="h-[72px] sm:h-[76px] lg:h-[88px]" />
 
         <nav aria-label="Main" className="hidden lg:block">
           <ul className="flex items-center gap-1 xl:gap-3">
@@ -154,7 +154,7 @@ export function Header({ phone, email, area, logoUrl, name }: Props) {
           <>
             <m.div
               key="backdrop"
-              className="fixed inset-0 top-[74px] z-40 bg-black/60 lg:hidden"
+              className="fixed inset-0 top-[88px] z-40 bg-black/60 lg:hidden"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
@@ -168,7 +168,7 @@ export function Header({ phone, email, area, logoUrl, name }: Props) {
               role="dialog"
               aria-modal="true"
               aria-label="Site navigation"
-              className="fixed top-[74px] right-0 bottom-0 z-50 flex w-full max-w-sm flex-col overflow-y-auto bg-charcoal px-6 pt-6 pb-28 lg:hidden"
+              className="fixed top-[88px] right-0 bottom-0 z-50 flex w-full max-w-sm flex-col overflow-y-auto bg-charcoal px-6 pt-6 pb-28 lg:hidden"
               initial={{ x: "100%" }}
               animate={{ x: 0 }}
               exit={{ x: "100%" }}

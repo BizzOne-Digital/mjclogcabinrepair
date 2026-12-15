@@ -36,7 +36,7 @@ export default async function ServicesPage() {
       <PageHero title={c.heroTitle} text={c.heroText} image={c.heroImage} crumb="Services" path="/services" label="What We Do" />
 
       {/* Jump navigation */}
-      <nav aria-label="Services on this page" className="sticky top-[74px] z-30 border-b border-beige bg-warm-white/95 backdrop-blur lg:top-[84px]">
+      <nav aria-label="Services on this page" className="sticky top-[88px] z-30 border-b border-beige bg-warm-white/95 backdrop-blur lg:top-[104px]">
         <ul className="container-site flex gap-2 overflow-x-auto py-3 [scrollbar-width:none]">
           {services.map((s) => (
             <li key={s.slug} className="shrink-0">

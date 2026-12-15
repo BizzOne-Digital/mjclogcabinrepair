@@ -3,12 +3,12 @@ import Link from "next/link";
 import { cn } from "@/lib/utils";
 
 /** Uses the admin-uploaded logo when set; otherwise a temporary branded text mark. */
-export function Logo({ logoUrl, name, className }: { logoUrl?: string; name: string; className?: string }) {
+export function Logo({ logoUrl, name, className, imageClassName }: { logoUrl?: string; name: string; className?: string; imageClassName?: string }) {
   const hasLogo = logoUrl && (logoUrl.startsWith("/api/uploads/") || logoUrl.startsWith("/images/"));
   return (
     <Link href="/" className={cn("group inline-flex items-center gap-3", className)} aria-label={`${name} home`}>
       {hasLogo ? (
-        <Image src={logoUrl} alt={name} width={180} height={72} className="h-12 w-auto rounded-md bg-white object-contain p-1 sm:h-14" priority />
+        <Image src={logoUrl} alt={name} width={441} height={400} className={cn("h-12 w-auto rounded-md bg-white object-contain p-1 sm:h-14", imageClassName)} priority />
       ) : (
         <span className="flex items-center gap-3">
           <svg viewBox="0 0 48 40" className="h-10 w-12 shrink-0 sm:h-11" aria-hidden="true">

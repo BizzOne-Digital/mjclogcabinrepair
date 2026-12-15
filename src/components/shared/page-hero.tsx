@@ -16,7 +16,7 @@ export function PageHero({ title, text, image, crumb, path, label }: Props) {
     ],
   };
   return (
-    <section className="relative isolate flex min-h-[420px] items-end overflow-hidden bg-charcoal pt-[74px] pb-14 sm:min-h-[480px] lg:min-h-[540px] lg:pt-[124px] lg:pb-20">
+    <section className="relative isolate flex min-h-[420px] items-end overflow-hidden bg-charcoal pt-[88px] pb-14 sm:min-h-[480px] lg:min-h-[540px] lg:pt-[140px] lg:pb-20">
       <Image src={safeImage(image, "/images/banners/about-banner.webp")} alt="" fill priority sizes="100vw" className="-z-10 animate-hero-zoom object-cover" />
       <div className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgb(17_17_16/0.92),rgb(17_17_16/0.6)_60%,rgb(17_17_16/0.35)),linear-gradient(0deg,rgb(17_17_16/0.7),transparent_50%)]" aria-hidden="true" />
       <div className="container-site">
