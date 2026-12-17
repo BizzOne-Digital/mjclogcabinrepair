@@ -5,7 +5,7 @@ import mongoose from "mongoose";
 import { Service, GalleryImage, SiteSettings, PageContent } from "../src/models";
 import { DEFAULT_SERVICES, DEFAULT_GALLERY, DEFAULT_SETTINGS } from "../src/config/site";
 
-const OLD_SERVICE = ["construction", "log-rot-repair", "maintenance", "caulking", "staining"].map((n) => `/images/services/${n}.webp`);
+const OLD_SERVICE = ["construction", "log-rot-repair", "maintenance", "caulking", "staining", "snow-plowing"].map((n) => `/images/services/${n}.webp`);
 const OLD_GALLERY = ["/images/hero/hero-desktop.webp", ...["cabin-01", "cabin-02", "cabin-03", "lake-cabin", "timber-work", "restoration", "winter-cabin"].map((n) => `/images/gallery/${n}.webp`)];
 
 async function main() {
@@ -22,6 +22,17 @@ async function main() {
   console.log("logo set:", st.modifiedCount);
   const pc = await PageContent.updateOne({ page: "about", "content.introImage": "/images/about/log-home.webp" }, { $set: { "content.introImage": "/images/about/real-log-home.webp" } });
   console.log("about intro:", pc.modifiedCount);
+  // Round 2 (owner photos, real banners): replace only values that still hold earlier defaults.
+  const swaps: [string, string, string, string][] = [
+    ["home", "aboutImage", "/images/about/craftsman.webp", "/images/about/maxime.webp"],
+    ["about", "introImage", "/images/about/real-log-home.webp", "/images/about/maxime-at-work.webp"],
+    ["about", "heroImage", "/images/banners/about-banner.webp", "/images/banners/real-about-banner.webp"],
+    ["services", "heroImage", "/images/banners/services-banner.webp", "/images/banners/real-services-banner.webp"],
+  ];
+  for (const [page, key, from, to] of swaps) {
+    const r = await PageContent.updateOne({ page, [`content.${key}`]: from }, { $set: { [`content.${key}`]: to } });
+    if (r.modifiedCount) console.log("page", page, key);
+  }
   await mongoose.disconnect();
 }
 main().catch((e) => { console.error(e); process.exit(1); });

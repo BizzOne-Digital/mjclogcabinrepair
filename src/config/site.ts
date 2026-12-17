@@ -143,8 +143,8 @@ export const DEFAULT_SERVICES: ServiceData[] = [
     description:
       "Maine winters can make getting in and out of your property a challenge. I offer seasonal snow plowing to help keep driveways clear and your property accessible through the winter months.",
     bullets: ["Seasonal snow removal", "Driveway clearing", "Winter property access"],
-    image: "/images/services/snow-plowing.webp",
-    imageAlt: "Pickup truck with an orange snowplow clearing a snowy driveway",
+    image: "/images/services/real-snow-plowing.webp",
+    imageAlt: "MJC Construction plow truck clearing a snowy road in Maine",
     icon: "snowflake",
     order: 6,
     published: true,
@@ -245,7 +245,7 @@ export const PAGE_DEFAULTS = {
     aboutTitle: "Experience, Craftsmanship & a Personal Approach",
     aboutText:
       "My journey in log home construction began in 1988. After working with the same company in Massachusetts until 2016, I moved to Maine and established my own business.\n\nToday, I bring decades of experience, personal attention, and a genuine passion for craftsmanship to every project. I treat every home as if it were my own, helping homeowners turn their ideas into reality.",
-    aboutImage: "/images/about/craftsman.webp",
+    aboutImage: "/images/about/maxime.webp",
     whyTitle: "Your Home. Our Craftsmanship.",
     galleryTitle: "Our Work",
     ctaTitle: "Ready to Bring Your Log Home Vision to Life?",
@@ -259,11 +259,11 @@ export const PAGE_DEFAULTS = {
       "Meet Maxime Chausse of MJC Log Cabin Repair. Log home construction experience since 1988, now serving Maine with construction, repair, and maintenance.",
     heroTitle: "Built on Experience. Driven by Craftsmanship.",
     heroText: "An owner-operated log home business in Maine, built on more than three decades of hands-on work.",
-    heroImage: "/images/banners/about-banner.webp",
+    heroImage: "/images/banners/real-about-banner.webp",
     introTitle: "Hi, I'm Maxime Chausse",
     introText:
       "I started building log homes in 1988 and spent the next 28 years with the same log home company in Massachusetts. In 2016, I moved to Maine and started my own business.\n\nI'm a small company, and I like it that way. When you call, you talk to me. When the work gets done, I'm the one doing it. I treat every job like it's my own home, and I'll take your ideas and designs and make them a reality.",
-    introImage: "/images/about/real-log-home.webp",
+    introImage: "/images/about/maxime-at-work.webp",
     philosophyTitle: "Every Home Treated Like My Own",
     philosophyText:
       "Good log home work comes down to patience, care, and doing things right the first time. Whether it's a new build, a rotted log, or a fresh coat of stain, I give every project the same attention I'd want for my own home.",
@@ -274,7 +274,7 @@ export const PAGE_DEFAULTS = {
       "Log home construction, log rot repair, maintenance, caulking and sealing, staining and finishing, and winter snow plowing in Maine. Request a personalized quote.",
     heroTitle: "Log Home Services",
     heroText: "Construction, restoration, and year-round care for log homes across Maine.",
-    heroImage: "/images/banners/services-banner.webp",
+    heroImage: "/images/banners/real-services-banner.webp",
   },
   testimonials: {
     seoTitle: "Testimonials | What Our Clients Say",

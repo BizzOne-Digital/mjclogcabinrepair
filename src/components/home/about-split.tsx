@@ -18,11 +18,11 @@ export function AboutSplit({ title, text, image }: { title: string; text: string
       <div className="grid lg:grid-cols-2">
         <div className="relative min-h-[360px] sm:min-h-[460px] lg:min-h-[640px]">
           <Image
-            src={safeImage(image, "/images/about/craftsman.webp")}
-            alt="Log home craftsman standing beside a log wall (illustrative image)"
+            src={safeImage(image, "/images/about/maxime.webp")}
+            alt="Maxime Chausse, owner of MJC Construction & Log Cabin Repairs"
             fill
             sizes="(min-width: 1024px) 50vw, 100vw"
-            className="object-cover"
+            className="object-cover object-[center_20%]"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-charcoal-2/90 max-lg:bg-gradient-to-b max-lg:to-charcoal-2" aria-hidden="true" />
         </div>

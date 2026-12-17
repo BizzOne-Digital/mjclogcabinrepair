@@ -46,7 +46,7 @@ export default async function AboutPage() {
         <div className="container-site grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
           <Reveal className="relative">
             <div className="relative aspect-[4/3.2] overflow-hidden rounded-[10px] shadow-warm-lg">
-              <Image src={safeImage(c.introImage, "/images/about/log-home.webp")} alt="Log home built by MJC" fill sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
+              <Image src={safeImage(c.introImage, "/images/about/maxime-at-work.webp")} alt="Maxime Chausse fitting a replacement log into a log wall" fill sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
             </div>
             <div className="absolute -right-3 -bottom-8 rounded-[10px] bg-charcoal px-7 py-6 text-white shadow-warm-lg sm:-right-8">
               <p className="font-serif text-4xl font-bold text-hemi">1988</p>
@@ -115,6 +115,28 @@ export default async function AboutPage() {
             <div className="relative mt-4 aspect-[16/9] overflow-hidden rounded-[10px]">
               <Image src="/images/projects/lodge-restoration.webp" alt="Log lodge restoration project by MJC" fill sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover" />
             </div>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* Family */}
+      <section aria-labelledby="family-heading" className="texture-dark py-20 text-warm-white lg:py-28">
+        <div className="container-site grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
+          <Reveal>
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[10px] shadow-warm">
+              <Image src="/images/about/maxime-allison.webp" alt="Maxime and Allison with their two dogs" fill sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
+            </div>
+          </Reveal>
+          <Reveal delay={0.1}>
+            <SectionHeading label="The People Behind MJC" title="Meet Maxime & Allison" align="left" id="family-heading" tone="dark" />
+            <p className="mt-6 text-lg leading-relaxed text-warm-white/85">
+              MJC is a family-run business. While Maxime handles the craftsmanship, his wife Allison is a big part of what makes the
+              company work. She keeps everything running smoothly, from looking after customers and setting up schedules to cutting
+              wood on the job.
+            </p>
+            <p className="mt-4 text-lg leading-relaxed text-warm-white/85">
+              When you work with MJC, you work directly with the two of us, and our two dogs are never far behind.
+            </p>
           </Reveal>
         </div>
       </section>
